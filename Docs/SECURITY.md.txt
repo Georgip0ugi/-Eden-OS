@@ -1,0 +1,15 @@
+4. SECURITY.md
+Security and Responsible Use
+Eden OS is intended for defensive security and authorised system administration.
+
+Security principles:
+- Read-only checks wherever practical.
+- User confirmation before sensitive changes.
+- No hard-coded passwords or API keys.
+- Restricted access to assistant tools.
+- Careful handling of camera credentials.
+- Avoid unnecessary exposure of management services.
+- Regular backups and recovery testing.
+Only use Eden OS against systems and networks you own or have permission to administer.
+
+The Security Centre is a monitoring aid, not a complete SIEM, antivirus replacement or professional security assessment.

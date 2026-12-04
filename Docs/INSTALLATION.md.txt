@@ -1,0 +1,31 @@
+Installation
+Requirements
+- Windows recommended for the current Security Centre implementation.
+- Python 3.
+- Tkinter.
+- Optional Ollama installation.
+- Optional Anthropic API key.
+- Optional compatible camera hardware.
+- Additional Python packages required by optional integrations.
+Setup
+1. Download or clone the repository.
+2. Install Python and required dependencies.
+3. Open a terminal in the Eden OS directory.
+4. Create a virtual environment if desired:
+python -m venv .venv
+
+
+5. Activate it and install dependencies if a requirements file exists:
+pip install -r requirements.txt
+
+
+6. Run the main Eden OS Python file:
+python Eden_OS.py
+
+
+Replace the filename with the actual entry point in the repository.
+AI configuration
+Ollama: Install Ollama, download a compatible model and configure the local provider in Eden.
+
+Claude: Configure an Anthropic API key through Eden's supported settings. Never commit API keys to GitHub.
+

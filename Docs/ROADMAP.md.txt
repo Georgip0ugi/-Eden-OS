@@ -1,0 +1,32 @@
+Eden OS Development Roadmap
+Phase 1 — Desktop Environment
+- Improve desktop design.
+- Consistent interface across applications.
+- Improve launcher and workspace functionality.
+Phase 2 — AI Core
+- Improve provider support.
+- Permission-aware AI tools.
+- Better assistant context and reporting.
+- Improved offline functionality.
+Phase 3 — Camera Vision Centre
+- Camera reliability.
+- Improved motion alerts.
+- Vision model integration.
+- Camera health monitoring.
+Phase 4 — Server and NAS Centre
+- Advanced storage monitoring.
+- Backup integrity and restore testing.
+- Drive health reporting.
+- Server performance monitoring.
+Phase 5 — Security Operations Centre
+- Expand defensive security checks.
+- Asset inventory.
+- Alert triage.
+- Security reporting.
+- Audit history.
+Phase 6 — Reliability
+- Automated tests.
+- Packaging.
+- Documentation.
+- Error handling.
+- Release management.

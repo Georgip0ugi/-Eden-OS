@@ -1,0 +1,52 @@
+Eden OS Features
+Eden Desktop
+A custom desktop interface featuring:
+- Dashboard
+- Application launcher
+- Start menu
+- Shortcuts
+- Workspace navigation
+- Integrated system tools
+Eden AI
+The central AI assistant supports:
+- Ollama local models
+- Anthropic Claude
+- Offline helper mode
+- AI-assisted system questions
+- Controlled application tools
+- Confirmation for sensitive actions
+Eden Command
+A central command interface for:
+- Launching Eden applications
+- Asking questions about the home server
+- Requesting NAS information
+- Reviewing security warnings
+- Getting camera-related assistance
+Camera Vision Centre
+Designed for supported:
+- USB cameras
+- IP cameras
+- RTSP camera streams
+Features include live viewing, snapshots, camera selection, motion-related alerts and AI image questions when a compatible vision model is available.
+NAS and Server Centre
+Provides home-lab visibility through:
+- Storage monitoring
+- Drive information
+- Capacity visualisation
+- Backup status
+- Storage forecasting
+- Network-share management
+Eden Security Centre
+The current Windows-oriented security checks include:
+- Windows Firewall status
+- Microsoft Defender status
+- BitLocker encryption status
+- UAC configuration
+- Remote Desktop configuration
+- SMBv1 status
+- Recent Windows hotfix information
+- Failed sign-in event counts
+- Eden data directory and backup-file presence
+Security reports can be exported as JSON and text.
+
+Important: These checks provide a limited security posture overview. They do not guarantee that a machine is secure or replace professional security monitoring.
